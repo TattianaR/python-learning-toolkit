@@ -24,3 +24,12 @@ During this project, I learned that a while loop gives the user the possibility 
 - Allow the user to remove or update a skill.
 - Improve the menu so it looks cleaner.
 - Add more features as I learn more Python.
+
+## Version 2 - Week 2 Improvements
+
+- Organised the programme into functions.
+- Improved input and error handling using `try/except`.
+- Improved the `add_skill()` function to check for duplicate skills.
+- Tested the programme with valid and invalid menu choices.
+- Made the menu structure cleaner and easier to manage.
+
